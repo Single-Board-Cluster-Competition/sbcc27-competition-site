@@ -22,7 +22,7 @@
 
 2. Secondhand, sponsored, donated, and previously owned hardware is permitted but must be assigned a reasonable market value.
 
-3. Teams using secondhand market pricing must provide at least three comparable listings supporting the declared price.
+3. Teams using secondhand market pricing must provide comparable listings supporting the declared price. Purchase receipts and other relevant documentation may be accepted at the organizing committee's discretion.
 
 4. International teams may use local market prices converted to USD using the exchange rate applicable at the time of proposal submission.
 
@@ -30,15 +30,15 @@
 
 1. The total wall-power consumption of all cluster equipment, including compute nodes, networking, storage, cooling, and peripherals, must remain below 300 W.
 
-2. Each physical processor or SoC package must have a manufacturer-specified TDP or manufacturer-supported configurable TDP (cTDP) of no more than 20 W. This limit applies to individual processor or SoC packages and excludes components external to the package.
+2. Each physical processor or SoC package must have a manufacturer-specified TDP, manufacturer-defined configurable TDP (cTDP), or manufacturer-defined rated power mode of no more than 20 W. This limit applies to individual processor or SoC packages and excludes components external to the package. For embedded platforms, manufacturer-defined module-level power ratings may be accepted subject to committee approval.
 
-3. Processors qualifying through a manufacturer-supported configurable TDP (cTDP) must operate in a manufacturer-supported TDP configuration of no more than 20 W throughout the competition.
+3. Hardware qualifying through configurable TDP or rated power modes must operate in an officially documented, manufacturer-defined power mode of no more than 20 W throughout the competition.
 
 4. Sustained processor or SoC package power consumption exceeding 20 W constitutes a power violation. The definition of sustained consumption, accepted measurement procedures, and applicable penalties shall be established by the organizing committee prior to the competition.
 
 5. Wall-power violations and applicable penalties shall follow the SCC26 power enforcement rules, adapted to SBCC power limits.
 
-6. Downclocking, undervolting, and manufacturer-supported configurable TDP (cTDP) adjustments are permitted on eligible hardware. Downclocking, undervolting, and other artificial power restrictions may not be used to establish eligibility for otherwise ineligible processors. Processors or SoCs without publicly documented TDP or cTDP ratings are subject to individual committee approval based on supporting technical documentation.
+6. Downclocking, undervolting, and other power adjustments are permitted on eligible hardware. Downclocking, undervolting, and other artificial power restrictions may not be used to establish eligibility for otherwise ineligible hardware. Hardware without publicly documented TDP, cTDP, or rated power modes is subject to individual committee approval based on supporting technical documentation.
 
 ## 5. Power Monitoring
 
