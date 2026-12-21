@@ -55,6 +55,6 @@
 
 2. Proposals must demonstrate compliance with cluster composition, hardware budget, and power requirements.
 
-3. Teams may submit hardware modifications within two weeks following proposal approval. All modifications are subject to organizing committee approval. Exceptions may be granted at the organizing committee's discretion.
+3. Teams must submit hardware proposals for committee approval, identifying component models, specifications, prices, applicable power ratings, and intended operating power configurations. All changes are subject to committee approval. Exceptions may be granted at the organizing committee's discretion.
 
 
